@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+/* body {
+  background-color:#006;
+  font-family: Arial, Helvetica, sans-serif;
+} */
+:root {
+  --bg: #e8e8e8;
+  --text: #000;
+}
+
+:root:has(input:checked) {
+  --bg: #212121;
+  --text: #fff;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+}

@@ -1,0 +1,9 @@
+.container {
+  display: flex;
+  gap: 20px;
+  width: 90%;
+  margin: auto;
+}
+@media (max-width:450px) {
+    
+}

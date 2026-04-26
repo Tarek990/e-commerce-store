@@ -1,0 +1,80 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1em;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.8);
+  width: 100%;
+  /* background-color: #fff; */
+  position: relative;
+}
+
+.circle {
+  color: #fff;
+  text-align: center;
+  background-color: red;
+  border-radius: 50%;
+  width: 17px;
+  height: 17px;
+  margin-top: -10px;
+  font-size: 13px;
+}
+
+/* اللينكات */
+.links ul {
+  display: flex;
+  gap: 15px;
+}
+
+.links ul li {
+  opacity: 0.6;
+  transition: 0.3s;
+}
+
+.links ul li:hover {
+  opacity: 1;
+}
+
+/* أيقونة المينيو */
+.menuIcon {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+}
+
+/* 📱 Responsive */
+@media (max-width: 450px) {
+
+  .menuIcon {
+    display: block;
+    margin: 10px;
+  }
+
+  .links {
+    position: absolute;
+    top: 70px;
+    left: 0;
+    width: 100%;
+    background-color: #172554; /* نفس لونك */
+    display: none;
+    flex-direction: column;
+    text-align: center;
+    padding: 20px 0;
+    z-index: 1000;
+  }
+
+  .links ul {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .links ul li {
+    color: white;
+    font-size: 18px;
+  }
+
+  /* لما تتفتح */
+  .active {
+    display: flex;
+  }
+}

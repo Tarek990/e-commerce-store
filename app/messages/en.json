@@ -1,0 +1,84 @@
+{
+  "Homepage": {
+    "title": "All you need in one place",
+    "content": " Discover a wide range of everyday products From beauty essentials to the finest fresh meatHigh quality, great prices, and fast delivery right to your door 🚀",
+    "btn": "Sign up"
+  },
+  "navbar": {
+    "home": "Home",
+
+    "About": "About",
+    "Review": "Review",
+    "Services": "Services"
+  },
+  "Authentication": {
+    "firstname": "First name",
+    "Lastname": "Last name",
+    "Password": "Password",
+    "GenderSelection": "Gender Selection",
+    "Male": "Male",
+    "Female": "Female",
+    "Other": "Other",
+    "submit": "Submit"
+  },
+  "cartpage": {
+    "item": "Item",
+    "ProductDetails": "Product Details",
+    "Price": "Price",
+    "Quantity": "Quantity",
+    "Subtotal": "Subtotal",
+    "remove": "remove",
+    "ContinueShopping": "Continue Shopping",
+    "SelectAddress": "Select Address",
+    "promocode": "promo code",
+    "apply": "apply",
+    "ShippingFee": "Shipping Fee",
+    "free": "Free",
+    "Tax": "Tax",
+    "Total": "Total",
+    "PlaceOrder": "Place Order",
+    "CartEmpty": "Your Cart is Empty"
+  },
+  "AboutUs": {
+    "WelcomeStore": "Welcome to our store",
+    "contentWelcome": " We are passionate about delivering high-quality products that meetyour everyday needs — whether it's beauty products or fresh fooditems.",
+    "OurMission": "Our Mission ",
+    "contentMission":"Our mission is to deliver quality, trust, and convenience in one place. We aim to make your shopping experience simple, fast, and enjoyable.",
+    "offers":"What We Offer",
+    "contentOffers":"We provide a wide range of carefully selected products",
+    "li1-offers":"Beauty & Makeup Products",
+    "li2-offers":"Fresh Food & Meat",
+    "li3-offers":"Daily household essentials",
+    "li4-offers":"Trending and high-demand items",
+    "WhyChooseUs":"Why Choose Us?",
+    "li1-Why":"High-quality products",
+    "li2-Why":"Fast and reliable delivery",
+    "li3-Why":"Easy and user-friendly shopping experience",
+    "li4-Why":"Dedicated customer support",
+    "p-why":"We focus on your satisfaction at every step.",
+    "OurVision":"Our Vision",
+    "p-Vision":"We aim to become one of the most trusted online stores by continuously improving our services and expanding our product selection.",
+    "ThankYou":"Thank You",
+    "p-Thankyou":"Thank you for trusting us 💙 We are always here to serve you betterand make your experience amazing."
+
+  },
+  "Services": {
+  "title": "Our Services 🛠️",
+  "description": "We provide a variety of services designed to make your shopping experience smooth, fast, and reliable.",
+
+  "fastDeliveryTitle": "Fast Delivery 🚚",
+  "fastDeliveryDesc": "We ensure your orders arrive quickly and safely right to your doorstep with reliable delivery partners.",
+
+  "secureTitle": "Secure Shopping 🔒",
+  "secureDesc": "Your data and payments are fully protected with modern security systems.",
+
+  "supportTitle": "24/7 Support 🎧",
+  "supportDesc": "Our support team is always available to help you with any issues or questions.",
+
+  "qualityTitle": "Best Quality Products ⭐",
+  "qualityDesc": "We carefully select high-quality products to ensure customer satisfaction.",
+
+  "moreTitle": "More Services Coming Soon 🚀",
+  "moreDesc": "We are constantly improving and adding new services to give you a better experience."
+}
+}
